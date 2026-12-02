@@ -10,9 +10,9 @@ There are two branches, one for the Duo S and one for the Duo 256M. Use one in y
 ```yaml
 ...
 gadget:
-  url: "https://github.com/queenkjuul/milkv-duo-snap"
+  url: "git://github.com/queenkjuul/milkv-duo-snap"
   branch: "duos" # or "duo256m"
-  type: "prebuilt"
+  type: "git"
 ...
 ```
 
