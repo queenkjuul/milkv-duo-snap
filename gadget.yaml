@@ -1,0 +1,20 @@
+volumes:
+  duos:
+    schema: gpt
+    bootloader: u-boot
+    structure:
+      - name: boot
+        filesystem: vfat
+        type: 0C
+        size: 128M
+        content:
+          - source: fip.bin
+            target: /fip.bin
+      - name: swap
+        type: 82
+        size: 256M
+      - name: rootfs
+        role: system-data
+        filesystem: ext4
+        type: 83
+        size: 1G
